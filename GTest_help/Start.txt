@@ -1,0 +1,2 @@
+ab_Grigorjevs (main)
+$ cd /d/du/testesana/Git_Lab_Grigorjevs/GTest/Sample-Test1/x64/
