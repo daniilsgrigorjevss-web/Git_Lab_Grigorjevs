@@ -1,5 +1,10 @@
 #pragma once
 
-inline int add(int a, int b) { return a + b; }
-inline int multiply(int a, int b) { return a * b; }
-inline bool isEven(int n) { return n % 2 == 0; }
+void swapElements(double arr[], int size, int i, int j) {
+    if (i < 0 || i >= size || j < 0 || j >= size) {
+        throw std::out_of_range("index out of range");
+    }
+    double temp = arr[i];
+    arr[i] = arr[j];
+    arr[j] = temp;
+}
